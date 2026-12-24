@@ -1,24 +1,81 @@
 # Roman Imperial Titulature in Egypt (beta)
 
-A database of the appellations of Roman emperors in documents from Egypt (mainly Greek), 30 BC – AD 284, by [Rikiya Sato](https://researchmap.jp/dbsmtkc) (Nagoya University).
-
 **https://roman-imperial-titulature-egypt.github.io/**
 
-This repository holds the files of the web application, beta version 0.1.2 of 2026-12-24 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing. The notes on the attributions, on the use of AI and on the sources are in the application, under “About this database”. The interface is in Japanese, English, German, French and Arabic; the last three were translated by Claude Opus 5.6 and have not yet been read by a speaker.
+[日本語](#日本語)
+
+A database of the appellations of Roman emperors in documents from Egypt (mainly Greek), 30 BC – AD 284, by [Rikiya Sato](https://researchmap.jp/dbsmtkc) (Nagoya University). This repository holds the files of the web application.
+
+## Version
+
+Beta 0.1.3. Data as of 2026-12-24 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+
+- **0.1.3** (2026-12-24) The notes on the database moved to GitHub.
+- **0.1.2** (2026-12-24) Some attributions and the columns of the saved tables revised.
+- **0.1.1** (2026-12-24) On phones the search box was hidden; corrected.
+- **0.1.0** (2026-12-24) First release.
+
+## Attributions
+
+For 6,989 of the appellations the grounds for the attribution are weaker and are still being checked. Where no emperor can be determined the case is given as unknown and is not counted.
+
+## Use of AI
+
+- The code and the rules for finding and attributing appellations were written by Claude Opus 5.5 and Claude Opus 5.6 (Anthropic) under the author’s direction.
+- 420 attributions were made by Claude from the Greek text and have not yet been checked by the author.
+- Document types, writers and addressees are drafts, assigned by rules from English translations and extracts made by Gemini 3.8 Flash (Google), and contain errors.
+- The English translations of papyri and ostraca (12,536 sources) are by Gemini 3.8 Flash and have not been checked by the author. They are for reference only and contain errors.
+- The German, French and Arabic of the interface were translated by Claude Opus 5.6 and have not yet been read by a speaker of these languages.
+
+## Sources
+
+- Texts of papyri and ostraca: [papyri.info](https://papyri.info/) (DDbDP, HGV), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), simplified.
+- Inscriptions: only the words naming the emperor and the line numbers, with a link to each text. For copyright reasons neither text nor translation is given. PHI Greek Inscriptions. The Packard Humanities Institute. https://epigraphy.packhum.org/ (texts retrieved 24–25 November 2026).
+- Reigns: D. Kienast, W. Eck and M. Heil, *Römische Kaisertabelle*, 6th ed., Darmstadt 2017.
+- Places and coordinates: [Trismegistos](https://www.trismegistos.org/), KU Leuven, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Map: [Natural Earth](https://www.naturalearthdata.com/). The coast, rivers and lakes are those of today, without Lake Nasser and the canals.
+- Letters of the title: STIX Two Text, Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts), only the letters used here, [SIL Open Font License 1.1](https://openfontlicense.org/).
 
 ## Reporting errors
 
 Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) with the edition and the line, or write to the author by way of [researchmap](https://researchmap.jp/dbsmtkc).
 
-## Sources
-
-- Texts of papyri and ostraca: [papyri.info](https://papyri.info/) (DDbDP, HGV), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), simplified.
-- Inscriptions: only the words naming the emperor and the line numbers, with a link to each text. PHI Greek Inscriptions. The Packard Humanities Institute. https://epigraphy.packhum.org/ (texts retrieved 24–25 November 2026).
-- English translations of papyri and ostraca: made by Gemini 3.8 Flash (Google), not checked by the author, for reference only. There are none for inscriptions.
-- Reigns: D. Kienast, W. Eck and M. Heil, *Römische Kaisertabelle*, 6th ed., Darmstadt 2017.
-- Places and coordinates: [Trismegistos](https://www.trismegistos.org/), KU Leuven, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- Letters of the title: STIX Two Text, Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts), only the letters used here, [SIL Open Font License 1.1](https://openfontlicense.org/).
-
 ---
 
-前30年から後284年までのエジプトの文書（主にギリシア語）に現れる、ローマ皇帝の呼称のデータベース（ベータ版）。[佐藤力矢](https://researchmap.jp/dbsmtkc)（名古屋大学）作成。確認の途中のため、数や判定は今後変わる。誤りは [Issues](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) か [researchmap](https://researchmap.jp/dbsmtkc) から。
+# 日本語
+
+前30年から後284年までのエジプトの文書（主にギリシア語）に現れる、ローマ皇帝の呼称のデータベース。[佐藤力矢](https://researchmap.jp/dbsmtkc)（名古屋大学）作成。このリポジトリには、ウェブアプリのファイルを置いている。
+
+## バージョン
+
+ベータ版 0.1.3。2026-12-24 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+
+- **0.1.3** (2026-12-24) 細かい説明を GitHub に移した。
+- **0.1.2** (2026-12-24) 皇帝の判定を一部改め、保存する表の列を整理した。
+- **0.1.1** (2026-12-24) スマートフォンの画面で検索欄が隠れていたのを直した。
+- **0.1.0** (2026-12-24) 最初の公開。
+
+## 皇帝の判定
+
+呼称のうち 6,989 件は、皇帝の判定の根拠が比較的弱く、確かめている途中。皇帝を決められないものは「不明」とし、数に入れない。
+
+## AI の利用
+
+- プログラムと、呼称の抽出・判定の規則は、作成者の指示のもとで Claude Opus 5.5 と Claude Opus 5.6（Anthropic）が書いた。
+- 420 件の皇帝の判定は Claude が本文を読んで決めたもので、作成者はまだ確かめていない。
+- 文書の種類と、書き手・宛先は、Gemini 3.8 Flash（Google）の英訳と抽出をもとに規則で付けた下案で、誤りを含む。
+- パピルスとオストラカに付けた英訳（12,536 点）は Gemini 3.8 Flash によるもので、作成者の確認は済んでいない。参考用で、誤りを含む。
+- 画面のドイツ語・フランス語・アラビア語は Claude Opus 5.6 の訳で、その言語を話す人の確認をまだ受けていない。
+
+## 出典
+
+- パピルスとオストラカの本文：[papyri.info](https://papyri.info/)（DDbDP・HGV）、[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)、加工あり。
+- 碑文：皇帝を名ざす語と行番号だけを示し、本文は PHI の各頁にリンクする。著作権の関係で、本文も訳も載せない。PHI Greek Inscriptions. The Packard Humanities Institute. https://epigraphy.packhum.org/ (texts retrieved 24–25 November 2026).
+- 在位年：D. Kienast, W. Eck, M. Heil, *Römische Kaisertabelle*, 6. Aufl., Darmstadt 2017。
+- 場所と座標：[Trismegistos](https://www.trismegistos.org/)、KU Leuven、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- 地図：[Natural Earth](https://www.naturalearthdata.com/)。海岸線・河川・湖は現代のもので、ナセル湖と運河は除いた。
+- 題字の書体：STIX Two Text（SIL Open Font License 1.1、上の英文を参照）。
+
+## 誤りの連絡
+
+刊本と行を添えて、[Issues](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) か [researchmap](https://researchmap.jp/dbsmtkc) から。
