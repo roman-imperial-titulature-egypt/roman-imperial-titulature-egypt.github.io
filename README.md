@@ -4,7 +4,7 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 **https://roman-imperial-titulature-egypt.github.io/**
 
-This repository holds the files of the web application, beta version 0.1.1 of 2026-12-24 (17,725 appellations in 13,065 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing. The notes on the attributions, on the use of AI and on the sources are in the application, under “About this database”. The interface is in Japanese, English, German, French and Arabic; the last three were translated by Claude Opus 5.6 and have not yet been read by a speaker.
+This repository holds the files of the web application, beta version 0.1.2 of 2026-12-24 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing. The notes on the attributions, on the use of AI and on the sources are in the application, under “About this database”. The interface is in Japanese, English, German, French and Arabic; the last three were translated by Claude Opus 5.6 and have not yet been read by a speaker.
 
 ## Reporting errors
 
