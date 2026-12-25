@@ -8,8 +8,9 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 ## Version
 
-Beta 0.2.0. Data as of 2026-12-25 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+Beta 0.3.0. Data as of 2026-12-25 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
 
+- **0.3.0** (2026-12-25) Interface in Chinese (simplified) and Korean.
 - **0.2.0** (2026-12-25) A history of changes for each source; two attributions revised; text direction corrected in the Arabic display.
 - **0.1.3** (2026-12-24) The notes on the database moved to GitHub.
 - **0.1.2** (2026-12-24) Some attributions and the columns of the saved tables revised.
@@ -26,7 +27,7 @@ For 7,144 of the appellations the grounds for the attribution are weaker and are
 - 429 attributions were made by Claude from the Greek text and have not yet been checked by the author.
 - Document types, writers and addressees are drafts, assigned by rules from English translations and extracts made by Gemini 3.8 Flash (Google), and contain errors.
 - The English translations of papyri and ostraca (12,536 sources) are by Gemini 3.8 Flash and have not been checked by the author. They are for reference only and contain errors.
-- The German, French and Arabic of the interface were translated by Claude Opus 5.6 and have not yet been read by a speaker of these languages.
+- The German, French, Arabic, Chinese and Korean of the interface were translated by Claude Opus 5.6 and have not yet been read by a speaker of these languages.
 
 ## Sources
 
@@ -49,8 +50,9 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## バージョン
 
-ベータ版 0.2.0。2026-12-25 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+ベータ版 0.3.0。2026-12-25 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
 
+- **0.3.0** (2026-12-25) 中国語（簡体字）と韓国語の画面を加えた。
 - **0.2.0** (2026-12-25) 史料ごとの更新履歴を加え、皇帝の判定を2件改めた。アラビア語の画面で本文の向きを直した。
 - **0.1.3** (2026-12-24) 細かい説明を GitHub に移した。
 - **0.1.2** (2026-12-24) 皇帝の判定を一部改め、保存する表の列を整理した。
@@ -67,7 +69,7 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 - 429 件の皇帝の判定は Claude が本文を読んで決めたもので、作成者はまだ確かめていない。
 - 文書の種類と、書き手・宛先は、Gemini 3.8 Flash（Google）の英訳と抽出をもとに規則で付けた下案で、誤りを含む。
 - パピルスとオストラカに付けた英訳（12,536 点）は Gemini 3.8 Flash によるもので、作成者の確認は済んでいない。参考用で、誤りを含む。
-- 画面のドイツ語・フランス語・アラビア語は Claude Opus 5.6 の訳で、その言語を話す人の確認をまだ受けていない。
+- 画面のドイツ語・フランス語・アラビア語・中国語（簡体字）・韓国語は Claude Opus 5.6 の訳で、その言語を話す人の確認をまだ受けていない。
 
 ## 出典
 
