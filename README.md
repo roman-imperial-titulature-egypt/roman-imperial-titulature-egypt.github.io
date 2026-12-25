@@ -8,8 +8,9 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 ## Version
 
-Beta 0.3.0. Data as of 2026-12-25 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+Beta 0.4.0. Data as of 2026-12-25 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
 
+- **0.4.0** (2026-12-25) Sources open in a panel at the side; the years can be moved through on the heatmap and the map; a link to each source; new cover. Thirteen appellations that came up under no emperor in the filter corrected.
 - **0.3.0** (2026-12-25) Interface in Chinese (simplified) and Korean.
 - **0.2.0** (2026-12-25) A history of changes for each source; two attributions revised; text direction corrected in the Arabic display.
 - **0.1.3** (2026-12-24) The notes on the database moved to GitHub.
@@ -19,7 +20,7 @@ Beta 0.3.0. Data as of 2026-12-25 (17,719 appellations in 13,060 sources). Check
 
 ## Attributions
 
-For 7,144 of the appellations the grounds for the attribution are weaker and are still being checked. Where no emperor can be determined the case is given as unknown and is not counted.
+For 7,157 of the appellations the grounds for the attribution are weaker and are still being checked. Where no emperor can be determined the case is given as unknown and is not counted.
 
 ## Use of AI
 
@@ -50,8 +51,9 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## バージョン
 
-ベータ版 0.3.0。2026-12-25 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+ベータ版 0.4.0。2026-12-25 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
 
+- **0.4.0** (2026-12-25) 史料の一覧が画面の横に開くようにし、年代を動かして見る機能と、史料ごとのリンクを加えた。表紙を改めた。絞り込みに出なかった呼称13件を、それぞれの皇帝の下に出るように直した。
 - **0.3.0** (2026-12-25) 中国語（簡体字）と韓国語の画面を加えた。
 - **0.2.0** (2026-12-25) 史料ごとの更新履歴を加え、皇帝の判定を2件改めた。アラビア語の画面で本文の向きを直した。
 - **0.1.3** (2026-12-24) 細かい説明を GitHub に移した。
@@ -61,7 +63,7 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## 皇帝の判定
 
-呼称のうち 7,144 件は、皇帝の判定の根拠が比較的弱く、確かめている途中。皇帝を決められないものは「不明」とし、数に入れない。
+呼称のうち 7,157 件は、皇帝の判定の根拠が比較的弱く、確かめている途中。皇帝を決められないものは「不明」とし、数に入れない。
 
 ## AI の利用
 
