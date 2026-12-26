@@ -8,8 +8,9 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 ## Version
 
-Beta 0.4.0. Data as of 2026-12-25 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+Beta 0.5.0. Data as of 2026-12-26 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
 
+- **0.5.0** (2026-12-26) New layout. The first page has a search box; the guide and the description of the sources are rewritten; credits and citation are in one place; the details of a source carry the names of their fields. In the Arabic interface, line numbers, dates and Greek beginning with a bracket were shown in the wrong order; this is corrected. Numbers and attributions are those of 0.4.0.
 - **0.4.0** (2026-12-25) Sources open in a panel at the side; the years can be moved through on the heatmap and the map; a link to each source; new cover. Thirteen appellations that came up under no emperor in the filter corrected.
 - **0.3.0** (2026-12-25) Interface in Chinese (simplified) and Korean.
 - **0.2.0** (2026-12-25) A history of changes for each source; two attributions revised; text direction corrected in the Arabic display.
@@ -51,8 +52,9 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## バージョン
 
-ベータ版 0.4.0。2026-12-25 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+ベータ版 0.5.0。2026-12-26 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
 
+- **0.5.0** (2026-12-26) 画面を改めた。最初のページにも検索欄を置き、使い方と収録史料の説明を書き直し、出典と引用を一か所にまとめた。史料の詳細に項目名を付けた。アラビア語の画面で、行番号、日付、括弧で始まるギリシア語の順序が逆になっていたのを直した。呼称の数と判定は 0.4.0 と同じ。
 - **0.4.0** (2026-12-25) 史料の一覧が画面の横に開くようにし、年代を動かして見る機能と、史料ごとのリンクを加えた。表紙を改めた。絞り込みに出なかった呼称13件を、それぞれの皇帝の下に出るように直した。
 - **0.3.0** (2026-12-25) 中国語（簡体字）と韓国語の画面を加えた。
 - **0.2.0** (2026-12-25) 史料ごとの更新履歴を加え、皇帝の判定を2件改めた。アラビア語の画面で本文の向きを直した。
