@@ -8,8 +8,9 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 ## Version
 
-Beta 0.6.0. Data as of 2026-12-30 (17,778 appellations in 13,098 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+Beta 0.7.0. Data as of 2026-12-30 (17,778 appellations in 13,098 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
 
+- **0.7.0** (2026-12-30) A comment can be sent on each source. Simpler cover. The credits now say that the attributions are still being checked.
 - **0.6.0** (2026-12-30) Simpler screens. The emperor is named beside the text, and the reference of a source can be copied. Colours changed to deep green; each view opens directly from the first page. The colours of a chart can be chosen. Dates are written in one way in each language, with the wording of the catalogue beside them; the dates of 11 sources that did not agree with the emperor named in the text corrected. Appellations missed beside gaps in the text added; extent and elements of the appellations revised; attributions to joint rulers corrected. In some sources the marks in the text stood beside the appellation; this is corrected.
 - **0.5.0** (2026-12-26) New layout. The first page has a search box; the guide and the description of the sources are rewritten; credits and citation are in one place; the details of a source carry the names of their fields. In the Arabic interface, line numbers, dates and Greek beginning with a bracket were shown in the wrong order; this is corrected. Numbers and attributions are those of 0.4.0.
 - **0.4.0** (2026-12-25) Sources open in a panel at the side; the years can be moved through on the heatmap and the map; a link to each source; new cover. Thirteen appellations that came up under no emperor in the filter corrected.
@@ -44,7 +45,7 @@ For 7,145 of the appellations the grounds for the attribution are weaker and are
 
 ## Reporting errors
 
-Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) with the edition and the line, or write to the author by way of [researchmap](https://researchmap.jp/dbsmtkc).
+Open the source in the app and press “Send a comment”: the source, the line and the present attribution are filled in. You can also open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) with the edition and the line, or write to the author by way of [researchmap](https://researchmap.jp/dbsmtkc).
 
 ---
 
@@ -54,8 +55,9 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## バージョン
 
-ベータ版 0.6.0。2026-12-30 時点のデータ（呼称 17,778 件、史料 13,098 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+ベータ版 0.7.0。2026-12-30 時点のデータ（呼称 17,778 件、史料 13,098 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
 
+- **0.7.0** (2026-12-30) 史料ごとに意見を送れるようにした。表紙を簡素にした。「出典と引用」に、皇帝の判定が確認中であることを書いた。
 - **0.6.0** (2026-12-30) 画面を整理した。皇帝の名を本文の横に示し、史料名を写せるようにした。色を深緑に改め、表紙から各画面を直接開けるようにした。グラフの色を選べるようにした。年代の書き方を言語ごとに統一し、目録の表記を横に残した。判定した皇帝と合わない年代を11点の史料で改めた。欠落の隣などで落ちていた呼称を足し、呼称の範囲と要素を見直し、共治の皇帝の判定を直した。一部の史料で、本文の印が呼称の位置からずれていたのを直した。
 - **0.5.0** (2026-12-26) 画面を改めた。最初のページにも検索欄を置き、使い方と収録史料の説明を書き直し、出典と引用を一か所にまとめた。史料の詳細に項目名を付けた。アラビア語の画面で、行番号、日付、括弧で始まるギリシア語の順序が逆になっていたのを直した。呼称の数と判定は 0.4.0 と同じ。
 - **0.4.0** (2026-12-25) 史料の一覧が画面の横に開くようにし、年代を動かして見る機能と、史料ごとのリンクを加えた。表紙を改めた。絞り込みに出なかった呼称13件を、それぞれの皇帝の下に出るように直した。
@@ -90,4 +92,4 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## 誤りの連絡
 
-誤りにお気づきの際は、刊本名と行を添えて、[Issues](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) または [researchmap](https://researchmap.jp/dbsmtkc) からお知らせください。
+誤りにお気づきの際は、アプリで史料を開いて「意見を送る」を押してください。史料、行、今の判定が入った状態で開きます。刊本名と行を添えて、[Issues](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) または [researchmap](https://researchmap.jp/dbsmtkc) からお知らせください。
