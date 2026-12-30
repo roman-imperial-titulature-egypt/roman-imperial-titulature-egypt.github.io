@@ -8,8 +8,9 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 ## Version
 
-Beta 0.7.1. Data as of 2026-12-30 (17,778 appellations in 13,098 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+Beta 0.7.2. Data as of 2026-12-31 (17,778 appellations in 13,098 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
 
+- **0.7.2** (2026-12-31) Acknowledgements added to the credits.
 - **0.7.1** (2026-12-30) Comments can be sent without an account.
 - **0.7.0** (2026-12-30) A comment can be sent on each source. Simpler cover. The credits now say that the attributions are still being checked.
 - **0.6.0** (2026-12-30) Simpler screens. The emperor is named beside the text, and the reference of a source can be copied. Colours changed to deep green; each view opens directly from the first page. The colours of a chart can be chosen. Dates are written in one way in each language, with the wording of the catalogue beside them; the dates of 11 sources that did not agree with the emperor named in the text corrected. Appellations missed beside gaps in the text added; extent and elements of the appellations revised; attributions to joint rulers corrected. In some sources the marks in the text stood beside the appellation; this is corrected.
@@ -44,6 +45,10 @@ For 7,145 of the appellations the grounds for the attribution are weaker and are
 - Map: [Natural Earth](https://www.naturalearthdata.com/). The coast, rivers and lakes are those of today, without Lake Nasser and the canals.
 - Letters of the title: STIX Two Text, Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts), only the letters used here, [SIL Open Font License 1.1](https://openfontlicense.org/).
 
+## Acknowledgements
+
+This work was supported by JST BOOST, Japan Grant Number JPMJBS2422. The author would like to thank the THERS Nagoya University, Program for Fostering Next Generation AI Professionals.
+
 ## Reporting errors
 
 Open the source in the app and press “Send a comment”: the source, the line and the present attribution are filled in. You can also open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) with the edition and the line, or write to the author by way of [researchmap](https://researchmap.jp/dbsmtkc).
@@ -56,8 +61,9 @@ Open the source in the app and press “Send a comment”: the source, the line 
 
 ## バージョン
 
-ベータ版 0.7.1。2026-12-30 時点のデータ（呼称 17,778 件、史料 13,098 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+ベータ版 0.7.2。2026-12-31 時点のデータ（呼称 17,778 件、史料 13,098 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
 
+- **0.7.2** (2026-12-31) 「出典と引用」に謝辞を加えた。
 - **0.7.1** (2026-12-30) 意見を、アカウントなしで送れるようにした。
 - **0.7.0** (2026-12-30) 史料ごとに意見を送れるようにした。表紙を簡素にした。「出典と引用」に、皇帝の判定が確認中であることを書いた。
 - **0.6.0** (2026-12-30) 画面を整理した。皇帝の名を本文の横に示し、史料名を写せるようにした。色を深緑に改め、表紙から各画面を直接開けるようにした。グラフの色を選べるようにした。年代の書き方を言語ごとに統一し、目録の表記を横に残した。判定した皇帝と合わない年代を11点の史料で改めた。欠落の隣などで落ちていた呼称を足し、呼称の範囲と要素を見直し、共治の皇帝の判定を直した。一部の史料で、本文の印が呼称の位置からずれていたのを直した。
@@ -91,6 +97,10 @@ Open the source in the app and press “Send a comment”: the source, the line 
 - 場所と座標：[Trismegistos](https://www.trismegistos.org/)、KU Leuven、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 地図：[Natural Earth](https://www.naturalearthdata.com/)。海岸線・河川・湖は現代のもので、ナセル湖と運河は除いた。
 - 題字の書体：STIX Two Text（SIL Open Font License 1.1、上の英文を参照）。
+
+## 謝辞
+
+本研究は、JST国家戦略分野の若手研究者及び博士後期課程学生の育成事業 JPMJBS2422 の支援を受けたものである。東海国立大学機構名古屋大学 次世代AI人材育成事業に感謝する。
 
 ## 誤りの連絡
 
