@@ -8,8 +8,9 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 ## Version
 
-Beta 0.5.0. Data as of 2026-12-26 (17,719 appellations in 13,060 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+Beta 0.6.0. Data as of 2026-12-30 (17,778 appellations in 13,098 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
 
+- **0.6.0** (2026-12-30) Simpler screens. The emperor is named beside the text, and the reference of a source can be copied. Colours changed to deep green; each view opens directly from the first page. The colours of a chart can be chosen. Dates are written in one way in each language, with the wording of the catalogue beside them; the dates of 11 sources that did not agree with the emperor named in the text corrected. Appellations missed beside gaps in the text added; extent and elements of the appellations revised; attributions to joint rulers corrected. In some sources the marks in the text stood beside the appellation; this is corrected.
 - **0.5.0** (2026-12-26) New layout. The first page has a search box; the guide and the description of the sources are rewritten; credits and citation are in one place; the details of a source carry the names of their fields. In the Arabic interface, line numbers, dates and Greek beginning with a bracket were shown in the wrong order; this is corrected. Numbers and attributions are those of 0.4.0.
 - **0.4.0** (2026-12-25) Sources open in a panel at the side; the years can be moved through on the heatmap and the map; a link to each source; new cover. Thirteen appellations that came up under no emperor in the filter corrected.
 - **0.3.0** (2026-12-25) Interface in Chinese (simplified) and Korean.
@@ -21,20 +22,21 @@ Beta 0.5.0. Data as of 2026-12-26 (17,719 appellations in 13,060 sources). Check
 
 ## Attributions
 
-For 7,157 of the appellations the grounds for the attribution are weaker and are still being checked. Where no emperor can be determined the case is given as unknown and is not counted.
+For 7,145 of the appellations the grounds for the attribution are weaker and are still being checked. Where no emperor can be determined the case is given as unknown and is not counted.
 
 ## Use of AI
 
 - The code and the rules for finding and attributing appellations were written by Claude Opus 5.5 and Claude Opus 5.6 (Anthropic) under the author’s direction.
-- 429 attributions were made by Claude from the Greek text and have not yet been checked by the author.
+- 397 attributions were made by Claude from the Greek text and have not yet been checked by the author.
 - Document types, writers and addressees are drafts, assigned by rules from English translations and extracts made by Gemini 3.8 Flash (Google), and contain errors.
-- The English translations of papyri and ostraca (12,536 sources) are by Gemini 3.8 Flash and have not been checked by the author. They are for reference only and contain errors.
+- The English translations of papyri and ostraca (12,534 sources) are by Gemini 3.8 Flash and have not been checked by the author. They are for reference only and contain errors.
 - The German, French, Arabic, Chinese and Korean of the interface were translated by Claude Opus 5.6 and have not yet been read by a speaker of these languages.
 
 ## Sources
 
 - Texts of papyri and ostraca: [papyri.info](https://papyri.info/) (DDbDP, HGV), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), simplified.
 - Inscriptions: only the words naming the emperor and the line numbers, with a link to each text. For copyright reasons neither text nor translation is given. PHI Greek Inscriptions. The Packard Humanities Institute. https://epigraphy.packhum.org/ (texts retrieved 24–25 November 2026).
+- Dates: HGV for papyri and ostraca, PHI for inscriptions, written in one way in each language; the wording of the catalogue is shown beside. Where the emperor named in the text does not agree with the date of the catalogue, the date has been corrected and the former one is given with it.
 - Reigns: D. Kienast, W. Eck and M. Heil, *Römische Kaisertabelle*, 6th ed., Darmstadt 2017.
 - Places and coordinates: [Trismegistos](https://www.trismegistos.org/), KU Leuven, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - Map: [Natural Earth](https://www.naturalearthdata.com/). The coast, rivers and lakes are those of today, without Lake Nasser and the canals.
@@ -52,8 +54,9 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## バージョン
 
-ベータ版 0.5.0。2026-12-26 時点のデータ（呼称 17,719 件、史料 13,060 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+ベータ版 0.6.0。2026-12-30 時点のデータ（呼称 17,778 件、史料 13,098 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
 
+- **0.6.0** (2026-12-30) 画面を整理した。皇帝の名を本文の横に示し、史料名を写せるようにした。色を深緑に改め、表紙から各画面を直接開けるようにした。グラフの色を選べるようにした。年代の書き方を言語ごとに統一し、目録の表記を横に残した。判定した皇帝と合わない年代を11点の史料で改めた。欠落の隣などで落ちていた呼称を足し、呼称の範囲と要素を見直し、共治の皇帝の判定を直した。一部の史料で、本文の印が呼称の位置からずれていたのを直した。
 - **0.5.0** (2026-12-26) 画面を改めた。最初のページにも検索欄を置き、使い方と収録史料の説明を書き直し、出典と引用を一か所にまとめた。史料の詳細に項目名を付けた。アラビア語の画面で、行番号、日付、括弧で始まるギリシア語の順序が逆になっていたのを直した。呼称の数と判定は 0.4.0 と同じ。
 - **0.4.0** (2026-12-25) 史料の一覧が画面の横に開くようにし、年代を動かして見る機能と、史料ごとのリンクを加えた。表紙を改めた。絞り込みに出なかった呼称13件を、それぞれの皇帝の下に出るように直した。
 - **0.3.0** (2026-12-25) 中国語（簡体字）と韓国語の画面を加えた。
@@ -65,20 +68,21 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## 皇帝の判定
 
-呼称のうち 7,157 件は、皇帝の判定の根拠が比較的弱く、確かめている途中。皇帝を決められないものは「不明」とし、数に入れない。
+呼称のうち 7,145 件は、皇帝の判定の根拠が比較的弱く、確かめている途中。皇帝を決められないものは「不明」とし、数に入れない。
 
 ## AI の利用
 
 - プログラムと、呼称の抽出・判定の規則は、作成者の指示のもとで Claude Opus 5.5 と Claude Opus 5.6（Anthropic）が書いた。
-- 429 件の皇帝の判定は Claude が本文を読んで決めたもので、作成者はまだ確かめていない。
+- 397 件の皇帝の判定は Claude が本文を読んで決めたもので、作成者はまだ確かめていない。
 - 文書の種類と、書き手・宛先は、Gemini 3.8 Flash（Google）の英訳と抽出をもとに規則で付けた下案で、誤りを含む。
-- パピルスとオストラカに付けた英訳（12,536 点）は Gemini 3.8 Flash によるもので、作成者の確認は済んでいない。参考用で、誤りを含む。
+- パピルスとオストラカに付けた英訳（12,534 点）は Gemini 3.8 Flash によるもので、作成者の確認は済んでいない。参考用で、誤りを含む。
 - 画面のドイツ語・フランス語・アラビア語・中国語（簡体字）・韓国語は Claude Opus 5.6 の訳で、その言語を話す人の確認をまだ受けていない。
 
 ## 出典
 
 - パピルスとオストラカの本文：[papyri.info](https://papyri.info/)（DDbDP・HGV）、[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)、加工あり。
 - 碑文：皇帝を名ざす語と行番号だけを示し、本文は PHI の各頁にリンクする。著作権の関係で、本文も訳も載せない。PHI Greek Inscriptions. The Packard Humanities Institute. https://epigraphy.packhum.org/ (texts retrieved 24–25 November 2026).
+- 年代：パピルスとオストラカは HGV、碑文は PHI による。書き方は言語ごとにそろえ、目録の表記を横に示す。本文の皇帝と目録の年代が合わない史料では、年代を改め、前の年代も示す。
 - 在位年：D. Kienast, W. Eck, M. Heil, *Römische Kaisertabelle*, 6. Aufl., Darmstadt 2017。
 - 場所と座標：[Trismegistos](https://www.trismegistos.org/)、KU Leuven、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 地図：[Natural Earth](https://www.naturalearthdata.com/)。海岸線・河川・湖は現代のもので、ナセル湖と運河は除いた。
@@ -86,4 +90,4 @@ Please open an [issue](https://github.com/roman-imperial-titulature-egypt/roman-
 
 ## 誤りの連絡
 
-刊本と行を添えて、[Issues](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) か [researchmap](https://researchmap.jp/dbsmtkc) から。
+誤りにお気づきの際は、刊本名と行を添えて、[Issues](https://github.com/roman-imperial-titulature-egypt/roman-imperial-titulature-egypt.github.io/issues) または [researchmap](https://researchmap.jp/dbsmtkc) からお知らせください。
