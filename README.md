@@ -8,8 +8,9 @@ A database of the appellations of Roman emperors in documents from Egypt (mainly
 
 ## Version
 
-Beta 0.7.2. Data as of 2026-12-31 (17,778 appellations in 13,098 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
+Beta 0.8.0. Data as of 2026-12-31 (17,778 appellations in 13,098 sources). Checking is still under way: numbers and attributions will change. Please give the version and the date when citing.
 
+- **0.8.0** (2026-12-31) The guide now shows the screens of the app. Saved PDFs are smaller; file names and headings are in the language of the page. Corrections to the Arabic screens and saved figures.
 - **0.7.2** (2026-12-31) Acknowledgements added to the credits.
 - **0.7.1** (2026-12-30) Comments can be sent without an account.
 - **0.7.0** (2026-12-30) A comment can be sent on each source. Simpler cover. The credits now say that the attributions are still being checked.
@@ -61,8 +62,9 @@ Open the source in the app and press “Send a comment”: the source, the line 
 
 ## バージョン
 
-ベータ版 0.7.2。2026-12-31 時点のデータ（呼称 17,778 件、史料 13,098 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
+ベータ版 0.8.0。2026-12-31 時点のデータ（呼称 17,778 件、史料 13,098 点）。確認の途中で、数や判定は今後変わる。引用するときは版の番号と日付を添えること。
 
+- **0.8.0** (2026-12-31) 使い方を、実際の画面で示すようにした。保存したPDFを軽くし、ファイル名と見出しを表示中の言語にした。アラビア語の画面と保存した図を直した。
 - **0.7.2** (2026-12-31) 「出典と引用」に謝辞を加えた。
 - **0.7.1** (2026-12-30) 意見を、アカウントなしで送れるようにした。
 - **0.7.0** (2026-12-30) 史料ごとに意見を送れるようにした。表紙を簡素にした。「出典と引用」に、皇帝の判定が確認中であることを書いた。
